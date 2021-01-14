@@ -2,13 +2,10 @@
 
 ![image](https://user-images.githubusercontent.com/26705587/102739800-71976c00-4391-11eb-82b7-e89e2a514f00.png)
 
-<br/>
+# 📽️ Live MD 
 
-# 🔴 Live MD 
+> **온라인 회의를 하는 사람들을 위한 마크다운 에디터 "실시간 소통 협업 에디터"**
 
-> 온라인 회의를 하는 사람들을 위한 마크다운 에디터 "실시간 소통 협업 에디터"
-
-<br/>
 
 ## ❓ 프로젝트 소개
 > LiveMD는 실시간 소통과 협업 에디터 작성을 동시에 제공하는 서비스입니다.  
@@ -21,7 +18,6 @@
 >     - 마크 다운 문법 활용
 >     - 실시간 협업 문서 작성
 
-<br/>
 
 ## 👨🏻‍💻 참여자
 |  🐬 FE  |  🐬 FE  |  🐹 BE  |  🐹 BE  |  🐇 DevOps  |
@@ -29,7 +25,6 @@
 |  <img src="https://github.com/kwak-bs/LiveMD/raw/master/images/teams/kwak-bs.jpg"  width="100px;" height="100px;" alt="kwak-bs"/>  |  <img src="https://github.com/kwak-bs/LiveMD/raw/master/images/teams/jswwW.png"  width="100px;" height="100px;" alt="JSWww"/>  |  <img src="https://avatars1.githubusercontent.com/u/52230415?s=460&u=852ba27b7a01fb17c1e955ea890b8a0931eee213&v=4"  width="100px;" height="100px;" alt="Joylish"/>  |  <img src="https://github.com/kwak-bs/LiveMD/raw/master/images/teams/soyoung.jpg"  width="100px;" height="100px;" alt="soyoung-Jung"/>  |  <img src="https://avatars1.githubusercontent.com/u/26705587?s=460&u=d538dcfbd12ccfdd4319b6ca22e855e98c4e24c7&v=4"  width="100px;" height="100px;" alt="hataerin"/>  |
 |     [곽병선](https://github.com/kwak-bs)  |   [조성원](https://github.com/johnyejin)  |   [이연주](https://github.com/JSWww)  |   [정소영](https://github.com/soyoung-Jung)  |   [하태린](https://github.com/hataerin)  |
 
-<br/>
 
 ## 📅 회의
 
@@ -51,7 +46,6 @@
 | 📗19   | 20   | 21   | 22   | 23   | 24   | 25   | 2주차         |
 | 26   | 27   | 28   | 29   | 30   | 31   |      | 3주차         |
 
-<br/>
 
 ### 🚋 11월
 
@@ -65,7 +59,6 @@
 | 23   | 24  | 25   | 26   | 27   | 28   |   29   | 6주차         |
 | 30   |   |    |    |    |    |      |    |
 
-<br/>
 
 ### 🚀 12월
 
