@@ -1,8 +1,8 @@
-### Team bbzzkk
+## Team bbzzkk
 
 [💒 Home](https://github.com/bbzzkk/livemd/wiki)
 
-----
+
 
 ## 📽️ Project
 
@@ -25,9 +25,9 @@
 - [Feed Back Log](https://github.com/bbzzkk/LiveMD/wiki/15.-Feedback-log)
 </details>
 
-----
 
-### 🙉 Team Rules
+
+## 🙉 Team Rules
 
 ✅ [그라운드 룰](https://github.com/bbzzkk/livemd/wiki/02.-Ground-Rules)
 
@@ -53,9 +53,9 @@
 - [Sprint 템플릿](https://github.com/bbzzkk/livemd/wiki/10.-Sprint-Template)
 </details>
 
-----
 
-### 📆 Progress
+
+## 📆 Progress
 
 ✍️ [Daily Scrum & Wrap-up Logs](https://github.com/bbzzkk/LiveMD/wiki#daily-scrum--wrap-up)
 
