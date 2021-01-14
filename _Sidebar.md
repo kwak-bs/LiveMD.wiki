@@ -29,12 +29,6 @@
 
 ## 🙉 Team Rules
 
-✅ [그라운드 룰](https://github.com/bbzzkk/livemd/wiki/02.-Ground-Rules)
-
-☑️ [스크럼 규칙](https://github.com/bbzzkk/livemd/wiki/01.-Scrum-Rules)
-
-⭕ [GIt flow 와 CI/CD](https://github.com/bbzzkk/livemd/wiki/03.-Git-Flows-&-CI-CD)
-
 <details>
     <summary>📒 Style Guides</summary>
     
@@ -52,6 +46,15 @@
 - [Wrap-Up 템플릿](https://github.com/bbzzkk/livemd/wiki/09.-Wrap-Up-Template)
 - [Sprint 템플릿](https://github.com/bbzzkk/livemd/wiki/10.-Sprint-Template)
 </details>
+
+
+✅ [그라운드 룰](https://github.com/bbzzkk/livemd/wiki/02.-Ground-Rules)
+
+☑️ [스크럼 규칙](https://github.com/bbzzkk/livemd/wiki/01.-Scrum-Rules)
+
+⭕ [GIt flow 와 CI/CD](https://github.com/bbzzkk/livemd/wiki/03.-Git-Flows-&-CI-CD)
+
+
 
 
 
