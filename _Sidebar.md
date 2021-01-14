@@ -58,6 +58,6 @@
 
 ## 📆 Progress
 
-✍️ [Daily Scrum & Wrap-up Logs](https://github.com/bbzzkk/LiveMD/wiki#daily-scrum--wrap-up)
+#### ✍️ [Daily Scrum & Wrap-up Logs](https://github.com/bbzzkk/LiveMD/wiki#daily-scrum--wrap-up)
 
-⏳ [Sprint Logs](https://github.com/bbzzkk/LiveMD/wiki/16.-Sprint-log)
+#### ⏳ [Sprint Logs](https://github.com/bbzzkk/LiveMD/wiki/16.-Sprint-log)
