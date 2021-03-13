@@ -7,7 +7,7 @@
 <details>
     <summary>📌 Planning</summary>
     
-- [화면기획서]()
+- [화면기획서](https://github.com/bbzzkk/livemd/wiki/18.-Screen-Plan)
 - [기획제안서]()
 - [API 명세서(깃북)]()
 </details>
