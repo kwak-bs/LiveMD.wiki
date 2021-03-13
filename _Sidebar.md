@@ -8,7 +8,8 @@
     <summary>📌 Planning</summary>
     
 - [화면기획서](https://github.com/kwak-bs/livemd/wiki/18.-Screen-Plan)
-- [기획제안서]()
+- 기획제안서(예정)
+- 제품백로그(예정)
 - [API 명세서(깃북)](https://github.com/kwak-bs/livemd/wiki/19-API-Specification)
 </details>
 
