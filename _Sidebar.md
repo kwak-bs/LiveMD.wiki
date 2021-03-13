@@ -16,7 +16,7 @@
     <summary>📃 Summary</summary>
     
 - [아키텍처](https://github.com/bbzzkk/livemd/wiki/13.-Architecture)
-- [실행 화면]()
+- [실행 화면](https://github.com/kwak-bs/livemd/wiki/17.-Run-Screen)
 - [기술 스택]()
 - [Why Log](https://github.com/bbzzkk/livemd/wiki/14.-Why-log)
 - [Feed Back Log](https://github.com/bbzzkk/LiveMD/wiki/15.-Feedback-log)
