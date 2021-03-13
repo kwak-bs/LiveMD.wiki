@@ -9,7 +9,7 @@
     
 - [화면기획서](https://github.com/kwak-bs/livemd/wiki/18.-Screen-Plan)
 - [기획제안서]()
-- [API 명세서(깃북)]()
+- [API 명세서(깃북)](https://github.com/kwak-bs/livemd/wiki/19-API-Specification)
 </details>
 
 <details>
